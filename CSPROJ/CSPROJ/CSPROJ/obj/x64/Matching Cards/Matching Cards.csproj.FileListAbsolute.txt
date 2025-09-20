@@ -1,0 +1,23 @@
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\bin\x64\Matching Cards\CSPROJ.exe.config
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\bin\x64\Matching Cards\CSPROJ.exe.manifest
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\bin\x64\Matching Cards\CSPROJ.application
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\bin\x64\Matching Cards\CSPROJ.exe
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\Matching Cards.csproj.AssemblyReference.cache
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.BackPoint.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.CreateProfile.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.History.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.level1.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.Level2.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.level3.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.Level4.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.Level5.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.Main.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.NewGame.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.Properties.Resources.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.Statistics.resources
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\Matching Cards.csproj.GenerateResource.cache
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\Matching Cards.csproj.CoreCompileInputs.cache
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.exe.manifest
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.application
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.exe
+D:\#A\GHOST\EDU\DevWorkspace\CSPROJ\CSPROJ\CSPROJ\CSPROJ\obj\x64\Matching Cards\CSPROJ.DeleteProfile.resources
